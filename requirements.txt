@@ -1,0 +1,17 @@
+# SVG parsing
+svgpathtools>=1.6.1
+
+# 2D geometry — polygon boolean ops, triangulation
+shapely>=2.0.0
+
+# 3D mesh + 3MF export
+trimesh[easy]>=4.5.0
+
+# Numeric
+numpy>=1.24.0
+
+# API (not needed for CLI-only use)
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
